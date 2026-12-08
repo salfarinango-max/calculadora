@@ -75,6 +75,10 @@ osx.kivy_version = 1.9.1
 
 # (bool) Indicate if the application should be fullscreen or not
 fullscreen = 0
+android.api = 35
+android.minapi = 23
+android.ndk = 25b
+android.skip_update = True
 
 # (string) Presplash background color (for android toolchain)
 # Supported formats are: #RRGGBB #AARRGGBB or one of the following names:
