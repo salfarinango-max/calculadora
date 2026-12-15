@@ -20,7 +20,7 @@ version = 0.1
 
 # (list) Application requirements
 # Versiones fijadas para evitar errores con Python 3.14 y Pillow 10+
-requirements = python3==3.11.5,kivy==2.3.0,kivymd==1.2.0,pillow==9.5.0
+requirements = python3==3.11.5,hostpython3==3.11.5,kivy==2.3.0,kivymd==1.2.0,pillow==9.5.0
 
 # (str) Supported orientation (one of landscape, sensorLandscape, portrait or all)
 orientation = portrait
